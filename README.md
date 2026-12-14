@@ -14,7 +14,7 @@ Most fresh pump.fun curves die, so Emberline only buys a young coin after
 strangers — not just its creator — have already pushed real SOL in:
 
 - **Entry gates:** age 30–2500 slots, real reserve 4–60 SOL, at least 18
-  trades from at least 18 unique buyers, decayed recent flow at least 65%
+  trades from at least 22 unique buyers, decayed recent flow at least 65%
   buy-side, price up 3%–120% versus ~60 slots ago and 10%–180% versus
   creation, no more than 12% off its peak, creator has not sold and did not
   supply more than 35% of the buy volume. On the kit's dev window the first
